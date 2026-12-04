@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>M&oacute;dulo 1.4 ê¢â¬â Qualidade e Atributos de Qualidade | Arquitetura DEV 2030</title>
+    <title>M&oacute;dulo 1.4 — Qualidade e Atributos de Qualidade | Arquitetura DEV 2030</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -11,7 +11,7 @@
             theme: {
                 extend: {
                     colors: {
-                        primary: '#FACC15',
+                        primary: '#6C67BD',
                         dark: {
                             900: '#111827',
                             800: '#1f2937',
@@ -49,13 +49,13 @@
         html:not(.dark) .bg-dark-700\/50 { background-color: rgba(243, 244, 246, 0.5); }
         html:not(.dark) .bg-dark-700\/30 { background-color: rgba(243, 244, 246, 0.3); }
         html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-        html:not(.dark) .text-primary { color: #a16207; }
+        html:not(.dark) .text-primary { color: #6C67BD; }
         html:not(.dark) .bg-primary\/10 { background-color: rgba(161, 98, 7, 0.08); }
         html:not(.dark) .border-primary\/40 { border-color: rgba(161, 98, 7, 0.25); }
-        html:not(.dark) .text-sky-400 { color: #0369a1; }
-        html:not(.dark) .text-yellow-400 { color: #a16207; }
-        html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
-        html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
+        html:not(.dark) .text-sky-400 { color: #697B93; }
+        html:not(.dark) .text-yellow-400 { color: #6C67BD; }
+        html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
+        html:not(.dark) .hover\:text-yellow-300:hover { color: #6C67BD; }
         html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95); }
 
         /* Scrollbar */
@@ -201,7 +201,7 @@
                 Cada <strong class="text-emerald-400">100ms</strong> a mais no carregamento reduz convers&atilde;o em <strong class="text-emerald-400">1%</strong> (Amazon). Performance n&atilde;o &eacute; sobre ser r&aacute;pido &mdash; &eacute; sobre atender expectativas mensuradas em percentis: P50, P95, P99.
             </p>
 
-            <!-- Box Conceito: LatêÂªncia vs Throughput -->
+            <!-- Box Conceito: Latência vs Throughput -->
             <div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
                 <div class="flex items-center gap-2 mb-4">
                     <span class="text-emerald-400 text-lg">&#128218;</span>
@@ -267,7 +267,7 @@
                 </div>
             </div>
 
-            <!-- Box Dica PrêÂ¡tica: Caching Strategies -->
+            <!-- Box Dica Prática: Caching Strategies -->
             <div class="bg-dark-800 rounded-xl border border-emerald-500/30 p-6">
                 <div class="flex items-center gap-2 mb-4">
                     <span class="text-emerald-400 text-lg">&#128161;</span>
@@ -437,7 +437,7 @@
         <!-- Divider -->
         <div class="border-t border-dark-600"></div>
 
-        <!-- ===================== TOPIC 3: SeguranêÂ§a ===================== -->
+        <!-- ===================== TOPIC 3: Segurança ===================== -->
         <section id="topic-3" class="space-y-6">
             <div class="flex items-center gap-3">
                 <span class="w-10 h-10 rounded-full bg-emerald-500/20 text-emerald-400 text-lg font-bold flex items-center justify-center flex-shrink-0">3</span>
@@ -479,7 +479,7 @@
                 </div>
             </div>
 
-            <!-- Box Alerta: ConsequêÂªncias de Falha -->
+            <!-- Box Alerta: Consequências de Falha -->
             <div class="bg-dark-800 rounded-xl border border-red-500/30 p-6">
                 <div class="flex items-center gap-2 mb-4">
                     <span class="text-red-400 text-lg">&#9888;&#65039;</span>
@@ -562,7 +562,7 @@
                 </div>
             </div>
 
-            <!-- Box Dados: NêÂ­veis de 9s -->
+            <!-- Box Dados: Níveis de 9s -->
             <div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
                 <div class="flex items-center gap-2 mb-4">
                     <span class="text-emerald-400 text-lg">&#128202;</span>
@@ -611,7 +611,7 @@
                 </div>
             </div>
 
-            <!-- Box Dica PrêÂ¡tica: Circuit Breaker -->
+            <!-- Box Dica Prática: Circuit Breaker -->
             <div class="bg-dark-800 rounded-xl border border-emerald-500/30 p-6">
                 <div class="flex items-center gap-2 mb-4">
                     <span class="text-emerald-400 text-lg">&#128161;</span>
@@ -701,7 +701,7 @@
                 </div>
             </div>
 
-            <!-- Box Dica PrêÂ¡tica -->
+            <!-- Box Dica Prática -->
             <div class="bg-dark-800 rounded-xl border border-emerald-500/30 p-6">
                 <div class="flex items-center gap-2 mb-4">
                     <span class="text-emerald-400 text-lg">&#128161;</span>
@@ -726,7 +726,7 @@
                 Os 3 pilares da observabilidade. O Stripe usa <strong class="text-emerald-400">distributed tracing</strong> para acompanhar cada requisi&ccedil;&atilde;o de pagamento por <strong class="text-emerald-400">15+ servi&ccedil;os</strong> &mdash; sem isso, debugar levaria horas em vez de minutos.
             </p>
 
-            <!-- Box Conceito: Logs, MêÂ©tricas, Traces -->
+            <!-- Box Conceito: Logs, Métricas, Traces -->
             <div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
                 <div class="flex items-center gap-2 mb-4">
                     <span class="text-emerald-400 text-lg">&#128218;</span>
@@ -903,7 +903,7 @@
                 </div>
             </div>
 
-            <!-- Box Dica PrêÂ¡tica -->
+            <!-- Box Dica Prática -->
             <div class="bg-dark-800 rounded-xl border border-emerald-500/30 p-6">
                 <div class="flex items-center gap-2 mb-4">
                     <span class="text-emerald-400 text-lg">&#128161;</span>
